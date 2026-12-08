@@ -134,7 +134,7 @@ impl Subscan {
         let mut result: SubscanResult = domain.into();
         let pool: Arc<SubscanModulePool> = self.config.clone().into();
 
-        let time = result.metadata.started_at.format(LOG_TIME_FORMAT);
+        let time = result.metadata.started_at.format(LOG_TIME_FORMAT).unwrap();
 
         log::info!("Started scan on {domain} ({time})");
 
@@ -152,7 +152,7 @@ impl Subscan {
 
         self.init(Some(module)).await;
 
-        let time = result.metadata.started_at.format(LOG_TIME_FORMAT);
+        let time = result.metadata.started_at.format(LOG_TIME_FORMAT).unwrap();
 
         log::debug!("Running {name} module on {domain} ({time})");
 
@@ -166,7 +166,7 @@ impl Subscan {
         let mut result: SubscanResult = domain.into();
         let pool: Arc<SubscanBrutePool> = self.config.clone().into();
 
-        let time = result.metadata.started_at.format(LOG_TIME_FORMAT);
+        let time = result.metadata.started_at.format(LOG_TIME_FORMAT).unwrap();
 
         let wordlist = self.config.wordlist.clone().expect("Wordlist must be specified!");
 

@@ -1,8 +1,8 @@
 use std::fs::File;
 
-use chrono::Utc;
 use clap::ValueEnum;
 use derive_more::Display;
+use time::OffsetDateTime;
 
 use crate::types::result::output::OutputFile;
 
@@ -29,7 +29,7 @@ impl OutputFormat {
     }
 
     fn get_output_file_name(&self, domain: &str) -> String {
-        let now = Utc::now().timestamp();
+        let now = OffsetDateTime::now_utc().unix_timestamp();
 
         match self {
             OutputFormat::TXT => format!("{domain}.{now}.{self}"),

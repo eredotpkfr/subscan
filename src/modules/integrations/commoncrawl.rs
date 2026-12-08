@@ -1,7 +1,6 @@
 use std::{collections::BTreeSet, io::Error};
 
 use async_trait::async_trait;
-use chrono::Datelike;
 use flume::Sender;
 use futures::TryStreamExt;
 use reqwest::Url;
@@ -99,7 +98,7 @@ impl SubscanModuleInterface for CommonCrawl {
         let extractor = self.extractor().await.unwrap();
 
         if let RequesterDispatcher::HTTPClient(requester) = &*requester {
-            let year = chrono::Utc::now().year().to_string();
+            let year = time::OffsetDateTime::now_utc().year().to_string();
             let query = format!("*.{domain}");
             let content = requester.get_content(self.url.clone()).await;
 

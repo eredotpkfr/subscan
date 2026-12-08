@@ -1,83 +1,22 @@
 <!-- markdownlint-disable MD033 MD041 -->
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/eredotpkfr/subscan/blob/main/assets/logo-light.png?raw=true">
-    <img alt="Subscan Logo" height="105px" src="https://github.com/eredotpkfr/subscan/blob/main/assets/logo-dark.png?raw=true">
-  </picture>
+  <img alt="Subscan Logo" height="105px" src="https://github.com/eredotpkfr/subscan/blob/main/assets/logo-light.png?raw=true#gh-dark-mode-only">
+  <img alt="Subscan Logo" height="105px" src="https://github.com/eredotpkfr/subscan/blob/main/assets/logo-dark.png?raw=true#gh-light-mode-only">
 </div>
 <br>
 <div align="center">
-  <a href="https://github.com/eredotpkfr/subscan/actions/workflows/tests.yml">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/actions/workflow/status/eredotpkfr/subscan/tests.yml?label=test&logo=Github&labelColor=ff3030&color=e6e6e6">
-      <img alt="GitHub Actions Test Workflow Status" src="https://img.shields.io/github/actions/workflow/status/eredotpkfr/subscan/tests.yml?label=test&logo=Github&labelColor=42445a&color=e6e6e6">
-    </picture>
-  </a>
-
-  <a href="https://app.codecov.io/gh/eredotpkfr/subscan">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/codecov/c/gh/eredotpkfr/subscan?labelColor=ff3030&color=e6e6e6&logo=codecov&logoColor=white">
-      <img alt="Codecov Status" src="https://img.shields.io/codecov/c/gh/eredotpkfr/subscan?labelColor=42445a&color=e6e6e6&logo=codecov&logoColor=white">
-    </picture>
-  </a>
-
-  <a href="https://crates.io/crates/subscan">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/crates/v/subscan?logoColor=white&color=e6e6e6&labelColor=ff3030">
-      <img alt="Crates.io" src="https://img.shields.io/crates/v/subscan?labelColor=42445a&color=e6e6e6">
-    </picture>
-  </a>
-
-  <a href="https://docs.rs/subscan/latest/subscan/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/docsrs/subscan?logoColor=white&color=e6e6e6&labelColor=ff3030&logo=Rust">
-      <img alt="Docs.rs" src="https://img.shields.io/docsrs/subscan?labelColor=42445a&color=e6e6e6&logo=Rust">
-    </picture>
-  </a>
-</div>
-<div align="center">
-  <a href="https://github.com/eredotpkfr/subscan/actions/workflows/docker.yml">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/actions/workflow/status/eredotpkfr/subscan/docker.yml?label=docker&logo=Docker&labelColor=ff3030&color=e6e6e6&logoColor=white">
-      <img alt="GitHub Actions Docker Workflow Status" src="https://img.shields.io/github/actions/workflow/status/eredotpkfr/subscan/docker.yml?label=docker&logo=Docker&labelColor=42445a&color=e6e6e6&logoColor=white">
-    </picture>
-  </a>
-
-  <a href="https://github.com/eredotpkfr/subscan/actions/workflows/mdbook.yml">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/actions/workflow/status/eredotpkfr/subscan/mdbook.yml?label=book&logo=Rust&labelColor=ff3030&color=e6e6e6">
-      <img alt="GitHub Actions Test Workflow Status" src="https://img.shields.io/github/actions/workflow/status/eredotpkfr/subscan/mdbook.yml?label=book&logo=Rust&labelColor=42445a&color=e6e6e6">
-    </picture>
-  </a>
-</div>
-<div align="center">
-  <a href="https://pre-commit.com/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit&logoColor=white&color=e6e6e6&labelColor=ff3030">
-      <img alt="Pre-commit Badge" src="https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit&logoColor=white&color=e6e6e6&labelColor=42445a">
-    </picture>
-  </a>
-
-  <a href="https://gitleaks.io/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/protected%20by-gitleaks-blue?color=e6e6e6&labelColor=ff3030">
-      <img alt="Gitleaks Badge" src="https://img.shields.io/badge/protected%20by-gitleaks-blue?color=e6e6e6&labelColor=42445a">
-    </picture>
-  </a>
-
-  <a href="https://github.com/rust-secure-code/safety-dance/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/unsafe-forbidden-success.svg?color=e6e6e6&labelColor=ff3030">
-      <img alt="Unsafe Forbidden" src="https://img.shields.io/badge/unsafe-forbidden-success.svg?color=e6e6e6&labelColor=42445a">
-    </picture>
-  </a>
-
-  <a href="https://github.com/eredotpkfr/subscan/blob/main/LICENSE">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/license/eredotpkfr/subscan?labelColor=ff3030&color=e6e6e6">
-      <img alt="License Badge" src="https://img.shields.io/github/license/eredotpkfr/subscan?labelColor=42445a&color=e6e6e6">
-    </picture>
-  </a>
+  <a href="https://github.com/eredotpkfr/subscan/actions/workflows/tests.yml"><img alt="Test" src="https://img.shields.io/github/actions/workflow/status/eredotpkfr/subscan/tests.yml?label=test&logo=Github&labelColor=ff3030&color=e6e6e6"></a>
+  <a href="https://app.codecov.io/gh/eredotpkfr/subscan"><img alt="Coverage" src="https://img.shields.io/codecov/c/gh/eredotpkfr/subscan?logo=codecov&logoColor=white&labelColor=ff3030&color=e6e6e6"></a>
+  <a href="https://crates.io/crates/subscan"><img alt="Crates.io" src="https://img.shields.io/crates/v/subscan?logoColor=white&labelColor=ff3030&color=e6e6e6"></a>
+  <a href="https://docs.rs/subscan/latest/subscan/"><img alt="Docs.rs" src="https://img.shields.io/docsrs/subscan?logo=Rust&logoColor=white&labelColor=ff3030&color=e6e6e6"></a>
+  <br>
+  <a href="https://github.com/eredotpkfr/subscan/actions/workflows/docker.yml"><img alt="Docker" src="https://img.shields.io/github/actions/workflow/status/eredotpkfr/subscan/docker.yml?label=docker&logo=Docker&logoColor=white&labelColor=ff3030&color=e6e6e6"></a>
+  <a href="https://github.com/eredotpkfr/subscan/actions/workflows/mdbook.yml"><img alt="Book" src="https://img.shields.io/github/actions/workflow/status/eredotpkfr/subscan/mdbook.yml?label=book&logo=Rust&labelColor=ff3030&color=e6e6e6"></a>
+  <br>
+  <a href="https://pre-commit.com/"><img alt="Pre-commit" src="https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit&logoColor=white&labelColor=ff3030&color=e6e6e6"></a>
+  <a href="https://gitleaks.io/"><img alt="Gitleaks" src="https://img.shields.io/badge/protected%20by-gitleaks-blue?labelColor=ff3030&color=e6e6e6"></a>
+  <a href="https://github.com/rust-secure-code/safety-dance/"><img alt="Unsafe Forbidden" src="https://img.shields.io/badge/unsafe-forbidden-success.svg?labelColor=ff3030&color=e6e6e6"></a>
+  <a href="https://github.com/eredotpkfr/subscan/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/eredotpkfr/subscan?labelColor=ff3030&color=e6e6e6"></a>
 </div>
 <br>
 <p align="center">
@@ -97,22 +36,22 @@ Subscan is a powerful subdomain enumeration tool built with [Rust](https://www.r
 
 ## Features
 
-- 🕵️ Smart Discovery Tricks
+- 🕵️ **Smart Discovery Tricks**
   - Use multiple search engines (`Google`, `Yahoo`, `Bing`, `DuckDuckGo`, etc.)
   - Integrate with APIs like `Shodan`, `Censys`, `VirusTotal` and more
   - Perform zone transfer checks
   - Subdomain brute-forcing with optimized wordlists
-- 🔍 Resolve IP addresses for all subdomains
-- 📎 Export reports in `CSV`, `HTML`, `JSON`, or `TXT` formats
-- 🛠️ Configurable
+- 🔍 **IP Resolution:** Resolve IP addresses for all subdomains
+- 📎 **Flexible Export:** Export reports in `CSV`, `HTML`, `JSON`, or `TXT` formats
+- 🛠️ **Configurable**
   - Customize HTTP requests (user-agent, timeout, etc.)
   - Rotate requests via proxies (`--proxy` argument)
   - Fine-tune IP resolver with `--resolver` arguments
   - Filter and run specific modules with `--skips` and `--modules`
-- 🐳 Docker Friendly
+- 🐳 **Docker Friendly**
   - Native support for `amd64` and `arm64` Linux platforms
   - A tiny container that won't eat up your storage — under 1GB and ready to roll 🚀
-- 💻 Compatible with multiple platforms and easy to install as a single binary
+- 💻 **Cross Platform:** Compatible with multiple platforms and easy to install as a single binary
 
 <!-- markdownlint-enable MD007 -->
 
