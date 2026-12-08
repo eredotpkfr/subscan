@@ -1,10 +1,7 @@
 <!-- markdownlint-disable MD033 MD041 -->
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/eredotpkfr/subscan/blob/main/assets/logo-light.png?raw=true">
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/eredotpkfr/subscan/blob/main/assets/logo-dark.png?raw=true">
-    <img alt="Subscan Logo" height="105px" src="https://github.com/eredotpkfr/subscan/blob/main/assets/logo-dark.png?raw=true">
-  </picture>
+  <img alt="Subscan Logo" height="105px" src="https://github.com/eredotpkfr/subscan/blob/main/assets/logo-light.png?raw=true#gh-dark-mode-only">
+  <img alt="Subscan Logo" height="105px" src="https://github.com/eredotpkfr/subscan/blob/main/assets/logo-dark.png?raw=true#gh-light-mode-only">
 </div>
 <br>
 <p align="center">
