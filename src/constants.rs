@@ -23,7 +23,8 @@ pub const DEFAULT_USER_AGENT: &str = "\
 /// Asterisk character to indicate all modules
 pub const ASTERISK: &str = "*";
 /// Time logging format
-pub const LOG_TIME_FORMAT: &str = "%H:%M:%S %Z";
+pub const LOG_TIME_FORMAT: &[time::format_description::BorrowedFormatItem<'_>] =
+    time::macros::format_description!("[hour]:[minute]:[second] UTC");
 /// Port number pattern to parse resolver ports from file
 pub const RL_PORT_PATTERN: &str = r#"(?<port>([1-9][0-9]{0,3}|[1-5][0-9]{4}|6[0-4][0-9]{3}|65[0-4][0-9]{2}|655[0-2][0-9]|6553[0-5]))"#;
 /// IPv4 pattern to find IPv4 addresses from resolver list file. This regex

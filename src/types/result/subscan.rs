@@ -1,10 +1,10 @@
 use std::io::Write;
 
-use chrono::Utc;
 use colored::Colorize;
 use csv::WriterBuilder;
 use serde::Serialize;
 use serde_json;
+use time::OffsetDateTime;
 
 use super::pool::PoolResult;
 use crate::{
@@ -174,7 +174,7 @@ impl SubscanResult {
     /// }
     /// ```
     pub async fn with_finished(mut self) -> Self {
-        self.metadata.finished_at = Utc::now();
+        self.metadata.finished_at = OffsetDateTime::now_utc();
         self.metadata.elapsed = self.metadata.finished_at - self.metadata.started_at;
         self.total = self.items.len();
 

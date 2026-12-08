@@ -1,6 +1,6 @@
-use chrono::{TimeDelta, Utc};
 use derive_more::{Display, From};
 use scraper::error::SelectorErrorKind;
+use time::{OffsetDateTime, SignedDuration};
 
 use crate::types::result::{
     statistics::SubscanModuleStatistic,
@@ -55,15 +55,15 @@ impl SubscanError {
     ///
     /// assert_eq!(stats.status, SkippedByUser.into());
     /// assert_eq!(stats.count, 0);
-    /// assert_eq!(stats.elapsed.num_seconds(), 0);
+    /// assert_eq!(stats.elapsed.whole_seconds(), 0);
     /// ```
     pub fn stats(&self) -> SubscanModuleStatistic {
         SubscanModuleStatistic {
             status: self.status(),
             count: 0,
-            started_at: Utc::now(),
-            finished_at: Utc::now(),
-            elapsed: TimeDelta::zero(),
+            started_at: OffsetDateTime::now_utc(),
+            finished_at: OffsetDateTime::now_utc(),
+            elapsed: SignedDuration::ZERO,
         }
     }
 }

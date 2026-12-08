@@ -88,6 +88,9 @@ async fn save_json_test() {
     let json: Value = serde_json::from_str(&read_to_string(name.clone()).unwrap()).unwrap();
 
     assert_eq!(json["metadata"]["target"], "foo.com");
+    assert!(json["metadata"]["started_at"].is_i64());
+    assert!(json["metadata"]["finished_at"].is_i64());
+    assert!(json["metadata"]["elapsed"].is_i64());
     assert_eq!(json["total"], 2);
     assert_eq!(json["items"].as_array().unwrap().clone(), expected);
 
