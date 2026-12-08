@@ -5,78 +5,18 @@
 </div>
 <br>
 <div align="center">
-  <a href="https://github.com/eredotpkfr/subscan/actions/workflows/tests.yml">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/actions/workflow/status/eredotpkfr/subscan/tests.yml?label=test&amp;logo=Github&amp;labelColor=ff3030&amp;color=e6e6e6">
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/actions/workflow/status/eredotpkfr/subscan/tests.yml?label=test&amp;logo=Github&amp;labelColor=42445a&amp;color=e6e6e6">
-      <img alt="Test" src="https://img.shields.io/github/actions/workflow/status/eredotpkfr/subscan/tests.yml?label=test&amp;logo=Github&amp;labelColor=42445a&amp;color=e6e6e6">
-    </picture>
-  </a>
-  <a href="https://app.codecov.io/gh/eredotpkfr/subscan">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/codecov/c/gh/eredotpkfr/subscan?logo=codecov&amp;logoColor=white&amp;labelColor=ff3030&amp;color=e6e6e6">
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/codecov/c/gh/eredotpkfr/subscan?logo=codecov&amp;logoColor=white&amp;labelColor=42445a&amp;color=e6e6e6">
-      <img alt="Coverage" src="https://img.shields.io/codecov/c/gh/eredotpkfr/subscan?logo=codecov&amp;logoColor=white&amp;labelColor=42445a&amp;color=e6e6e6">
-    </picture>
-  </a>
-  <a href="https://crates.io/crates/subscan">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/crates/v/subscan?logoColor=white&amp;labelColor=ff3030&amp;color=e6e6e6">
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/crates/v/subscan?logoColor=white&amp;labelColor=42445a&amp;color=e6e6e6">
-      <img alt="Crates.io" src="https://img.shields.io/crates/v/subscan?logoColor=white&amp;labelColor=42445a&amp;color=e6e6e6">
-    </picture>
-  </a>
-  <a href="https://docs.rs/subscan/latest/subscan/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/docsrs/subscan?logo=Rust&amp;logoColor=white&amp;labelColor=ff3030&amp;color=e6e6e6">
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/docsrs/subscan?logo=Rust&amp;logoColor=white&amp;labelColor=42445a&amp;color=e6e6e6">
-      <img alt="Docs.rs" src="https://img.shields.io/docsrs/subscan?logo=Rust&amp;logoColor=white&amp;labelColor=42445a&amp;color=e6e6e6">
-    </picture>
-  </a>
+  <a href="https://github.com/eredotpkfr/subscan/actions/workflows/tests.yml"><img alt="Test" src="https://img.shields.io/github/actions/workflow/status/eredotpkfr/subscan/tests.yml?label=test&logo=Github&labelColor=ff3030&color=e6e6e6"></a>
+  <a href="https://app.codecov.io/gh/eredotpkfr/subscan"><img alt="Coverage" src="https://img.shields.io/codecov/c/gh/eredotpkfr/subscan?logo=codecov&logoColor=white&labelColor=ff3030&color=e6e6e6"></a>
+  <a href="https://crates.io/crates/subscan"><img alt="Crates.io" src="https://img.shields.io/crates/v/subscan?logoColor=white&labelColor=ff3030&color=e6e6e6"></a>
+  <a href="https://docs.rs/subscan/latest/subscan/"><img alt="Docs.rs" src="https://img.shields.io/docsrs/subscan?logo=Rust&logoColor=white&labelColor=ff3030&color=e6e6e6"></a>
   <br>
-  <a href="https://github.com/eredotpkfr/subscan/actions/workflows/docker.yml">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/actions/workflow/status/eredotpkfr/subscan/docker.yml?label=docker&amp;logo=Docker&amp;logoColor=white&amp;labelColor=ff3030&amp;color=e6e6e6">
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/actions/workflow/status/eredotpkfr/subscan/docker.yml?label=docker&amp;logo=Docker&amp;logoColor=white&amp;labelColor=42445a&amp;color=e6e6e6">
-      <img alt="Docker" src="https://img.shields.io/github/actions/workflow/status/eredotpkfr/subscan/docker.yml?label=docker&amp;logo=Docker&amp;logoColor=white&amp;labelColor=42445a&amp;color=e6e6e6">
-    </picture>
-  </a>
-  <a href="https://github.com/eredotpkfr/subscan/actions/workflows/mdbook.yml">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/actions/workflow/status/eredotpkfr/subscan/mdbook.yml?label=book&amp;logo=Rust&amp;labelColor=ff3030&amp;color=e6e6e6">
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/actions/workflow/status/eredotpkfr/subscan/mdbook.yml?label=book&amp;logo=Rust&amp;labelColor=42445a&amp;color=e6e6e6">
-      <img alt="Book" src="https://img.shields.io/github/actions/workflow/status/eredotpkfr/subscan/mdbook.yml?label=book&amp;logo=Rust&amp;labelColor=42445a&amp;color=e6e6e6">
-    </picture>
-  </a>
+  <a href="https://github.com/eredotpkfr/subscan/actions/workflows/docker.yml"><img alt="Docker" src="https://img.shields.io/github/actions/workflow/status/eredotpkfr/subscan/docker.yml?label=docker&logo=Docker&logoColor=white&labelColor=ff3030&color=e6e6e6"></a>
+  <a href="https://github.com/eredotpkfr/subscan/actions/workflows/mdbook.yml"><img alt="Book" src="https://img.shields.io/github/actions/workflow/status/eredotpkfr/subscan/mdbook.yml?label=book&logo=Rust&labelColor=ff3030&color=e6e6e6"></a>
   <br>
-  <a href="https://pre-commit.com/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit&amp;logoColor=white&amp;labelColor=ff3030&amp;color=e6e6e6">
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit&amp;logoColor=white&amp;labelColor=42445a&amp;color=e6e6e6">
-      <img alt="Pre-commit" src="https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit&amp;logoColor=white&amp;labelColor=42445a&amp;color=e6e6e6">
-    </picture>
-  </a>
-  <a href="https://gitleaks.io/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/protected%20by-gitleaks-blue?labelColor=ff3030&amp;color=e6e6e6">
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/protected%20by-gitleaks-blue?labelColor=42445a&amp;color=e6e6e6">
-      <img alt="Gitleaks" src="https://img.shields.io/badge/protected%20by-gitleaks-blue?labelColor=42445a&amp;color=e6e6e6">
-    </picture>
-  </a>
-  <a href="https://github.com/rust-secure-code/safety-dance/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/unsafe-forbidden-success.svg?labelColor=ff3030&amp;color=e6e6e6">
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/unsafe-forbidden-success.svg?labelColor=42445a&amp;color=e6e6e6">
-      <img alt="Unsafe Forbidden" src="https://img.shields.io/badge/unsafe-forbidden-success.svg?labelColor=42445a&amp;color=e6e6e6">
-    </picture>
-  </a>
-  <a href="https://github.com/eredotpkfr/subscan/blob/main/LICENSE">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/license/eredotpkfr/subscan?labelColor=ff3030&amp;color=e6e6e6">
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/license/eredotpkfr/subscan?labelColor=42445a&amp;color=e6e6e6">
-      <img alt="License" src="https://img.shields.io/github/license/eredotpkfr/subscan?labelColor=42445a&amp;color=e6e6e6">
-    </picture>
-  </a>
+  <a href="https://pre-commit.com/"><img alt="Pre-commit" src="https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit&logoColor=white&labelColor=ff3030&color=e6e6e6"></a>
+  <a href="https://gitleaks.io/"><img alt="Gitleaks" src="https://img.shields.io/badge/protected%20by-gitleaks-blue?labelColor=ff3030&color=e6e6e6"></a>
+  <a href="https://github.com/rust-secure-code/safety-dance/"><img alt="Unsafe Forbidden" src="https://img.shields.io/badge/unsafe-forbidden-success.svg?labelColor=ff3030&color=e6e6e6"></a>
+  <a href="https://github.com/eredotpkfr/subscan/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/eredotpkfr/subscan?labelColor=ff3030&color=e6e6e6"></a>
 </div>
 <br>
 <p align="center">
