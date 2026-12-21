@@ -36,7 +36,7 @@ futures = "0.3.34"
 headless_chrome = { version = "1.0.22", default-features = false, features = ["fetch"] }
 hickory-client = { version = "0.25.2", default-features = false }
 hickory-resolver = { version = "0.26.4", default-features = false, features = ["system-config", "tokio"] }
-itertools = "0.15.0"
+itertools = "0.16.0"
 log = "0.4.35"
 prettytable-rs = "0.10.0"
 regex = "1.13.2"
